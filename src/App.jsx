@@ -20,7 +20,8 @@ function App() {
 
   const cardData= [
         {id: 1, title: "Karta 1", img: "/images/react.webp"},
-        {id: 2, title: "Karta 2", img: "/images/php.webp"}
+        {id: 2, title: "Karta 2", img: "/images/react.webp"},
+        {id: 3, title: "Karta 3", img: "/images/php.webp"}
     ]
 
 const technologies = [
