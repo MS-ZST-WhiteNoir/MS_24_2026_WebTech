@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const numbers = [4, 11, 18, 7, 25, 10];
+        const greaterThanTen = numbers.filter((number) => number > 10);
+        const lesserThanTen = numbers.filter((number) => number <= 10);
+        const evenNumbers = numbers.filter((number) => number % 2 == 0);
+        const products = [
+            { id: 1, name: "Laptop", category: "Komputery", price: 3500 },
+            { id: 2, name: "Mysz", category: "Akcesoria", price: 80 },
+            { id: 3, name: "Klawiatura", category: "Akcesoria", price: 200 },
+            { id: 4, name: "Monitor", category: "Monitory", price: 900 }
+        ];
+        const accessories = products.filter(
+            (product) => product.category === "Komputery"
+        );
+        const value = products.filter(
+            (product) => product.price <= 200
+        );
+        const phones = products.filter(
+            (product) => product.category === "Telefony"
+        );
+        console.log("Przewidywane większe: " + 11 + " " + 18 + " " + 25);
+        console.log("Większe:" + greaterThanTen);
+        console.log("Mniejsze:" + lesserThanTen);
+        console.log("Parzyste:" + evenNumbers);
+        console.log(accessories);
+        console.log(value);
+        console.log(phones.length)
+    </script>
+</body>
+
+</html>
