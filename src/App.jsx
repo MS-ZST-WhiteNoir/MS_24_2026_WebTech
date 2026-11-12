@@ -20,13 +20,13 @@ import Counter from './components/Counter'
 import ProductList from './components/ProductList'
 import Photo from './components/Photos'
 import Check from './components/Check';
+import Egz from './components/Egz';
 
 function App() {
 
   return (
     <div>
-      <Check/>
-      <Check/>
+      <Egz/>
     </div>
   );
 }
